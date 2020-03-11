@@ -5,7 +5,8 @@ By using MVC architecture our application works like Single Page Application (SP
 The Technical Flow of the App.
 
 **Controller Object** – controls interactions between Model and View.
-**PARAMETERS:** model object and view object.
+
+* **PARAMETERS:** model object and view object.
 
 ***.HTML FILES**
 index.html - Our application starting file (in other words - It is the application entry point.)
