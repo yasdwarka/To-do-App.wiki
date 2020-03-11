@@ -1,0 +1,1 @@
+This page constitutes about the technical workflow of the App.
