@@ -1,0 +1,4 @@
+* Home
+* About the App
+* Finding bugs
+* Tests 
