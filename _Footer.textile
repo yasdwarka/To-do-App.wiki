@@ -1,12 +1,2 @@
 
 
-
-# To-do-App Structure
-# Finding Bugs
-# Adding Tests
-# To-do-List Performance Audit
-# Competitor's Performance Audit
-# Summary & Recommendations
-
-***
-
