@@ -7,6 +7,12 @@ The Technical Flow of the App.
 **Controller Object** – controls interactions between Model and View.
 **PARAMETERS:** model object and view object.
 
+*** .HTML FILES**
+index.html - Our application starting file (in other words - It is the application entry point.)
+
+*** .CSS FILES**
+index.css - Defines our application CSS styles
+
 ## * PROTOTYPES:
 
 * setView (loads and initialize the view)
