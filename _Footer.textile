@@ -1,10 +1,12 @@
-Home
-About the App
-Finding bugs
-Tests 
-Audit Performance
-Summary and Recommendations
+
+# Home
+# Introduction
+# To-do-App Structure
+# Finding Bugs
+# Adding Tests
+# To-do-List Performance Audit
+# Competitor's Performance Audit
+# Summary & Recommendations
+
 ***
-
-
 
