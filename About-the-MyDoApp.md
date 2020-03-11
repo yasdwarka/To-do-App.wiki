@@ -42,7 +42,8 @@ index.css - Defines our application CSS styles
 * removeAll (removes all data from storage)
 * getCount (counting active, completed and total tasks by finding the in the storage)
 
-## **View Object**- manipulates DOM structures attached to user interaction. It has two simple entry points:
+## **View Object**
+ manipulates DOM structures attached to user interaction. It has two simple entry points:
 * bind (takes a todo application event and registers the handler)
 * render (renders the given command with the options)
 
