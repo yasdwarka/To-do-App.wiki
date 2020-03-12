@@ -22,13 +22,13 @@ To create or modify tests open and modify ControllerSpec.js file located in the 
 5. **'should highlight "All" filter by default'**
 * sets 'all' as default, takes total count, even if it's empty
 
-6.**'should toggle all todos to completed'**
+6. **'should toggle all todos to completed'**
 * updates all tasks as completed (model component)
 
-7.**'should update the view'**
+7. **'should update the view'**
 * updates the status as completed (view component)
 
-8.**'should add a new todo to the model'**
+8. **'should add a new todo to the model'**
 * adds new task to the list
 
 9. **'should remove an entry from the model'**
