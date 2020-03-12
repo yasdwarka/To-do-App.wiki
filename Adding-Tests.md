@@ -23,10 +23,10 @@ To create or modify tests open and modify ControllerSpec.js file located in the 
 * sets 'all' as default, takes total count, even if it's empty
 
 6.**'should toggle all todos to completed'**
-*updates all tasks as completed (model component)
+* updates all tasks as completed (model component)
 
 7.**'should update the view'**
-updates the status as completed (view component)
+* updates the status as completed (view component)
 
 8.**'should add a new todo to the model'**
 * adds new task to the list
