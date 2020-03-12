@@ -4,29 +4,29 @@ In this Jasmine dubbing process was required to add some tests to already writte
 1. **'should show entries on start-up’**
 * the ‘todo’ array should be empty, when the application starts
 
-1. **‘should show all entries without "all" route’**
+2. **‘should show all entries without "all" route’**
 * shows total count of the tasks, array can be empty or filled it with the tasks
 
-1. **‘should show active entries’**
+3. **‘should show active entries’**
 * the completed tasks which are set to false (completed = false)
 
-1. **'should show completed entries'**
+4. **'should show completed entries'**
 * the completed tasks which are set to true (completed = true)
 
-1. **'should show the content block when todos exists'**
+5. **'should show the content block when todos exists'**
 * create a list of the tasks, when they exist
 
-1. **'should highlight "All" filter by default'**
+6. **'should highlight "All" filter by default'**
 * sets 'all' as default, takes total count, even if it's empty
 
-1. **'should toggle all todos to completed'**
+7. **'should toggle all todos to completed'**
 * updates all tasks as completed (model component)
 
-1. **'should update the view'**
+8. **'should update the view'**
 * updates the status as completed (view component)
 
-1. **'should add a new todo to the model'**
+9. **'should add a new todo to the model'**
 * adds new task to the list
 
-1. **'should remove an entry from the model'**
+10. **'should remove an entry from the model'**
 * removes todo task (model component), empty array
