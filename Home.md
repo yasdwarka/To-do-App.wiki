@@ -4,7 +4,7 @@ Welcome to the To-do-App  Technical documentation
 
 **## Table of Contents**
 
-1.[Introduction](https://github.com/yasdwarka/To-do-App/wiki/Home/_edit)
+1.[Introduction](https://github.com/yasdwarka/To-do-App/wiki/Home/_home)
 
 1. The the-to-do App
 1. How it works (technically)
