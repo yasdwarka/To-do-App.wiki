@@ -4,8 +4,10 @@ Welcome to the To-do-App  Technical documentation
 
 **## Table of Contents**
 
-1. 
-1. The the-to-do App
+1.
+1. The the-to-
+***
+do App
 1. How it works (technically)
 1. Bugs fixing
 1. Adding tests
