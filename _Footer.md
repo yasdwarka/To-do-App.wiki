@@ -1,9 +1,8 @@
 
 
-[Introduction]
+[Introduction](https://github.com/yasdwarka/To-do-App/wiki)
 ***
-(https://github.com/yasdwarka/To-do-App/wiki)[Functioning of the to do App]
-***
+[Functioning of the to do App]
 (https://github.com/yasdwarka/To-do-App/wiki/2.-Functioning-of-the-to-do-App)
 ***
 [Finding bugs](https://github.com/yasdwarka/To-do-App/wiki/3.-Finding-bugs)[Adding Tests](https://github.com/yasdwarka/To-do-App/wiki/4.-Adding-Tests)
