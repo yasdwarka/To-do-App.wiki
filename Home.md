@@ -2,7 +2,7 @@ Welcome to the To-do-App  Technical documentation
 
 
 
-**##  Table of Contents**
+### **Table of Contents**
 
 [Introduction](https://github.com/yasdwarka/To-do-App/wiki)
 
