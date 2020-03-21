@@ -6,7 +6,7 @@ Welcome to the To-do-App  Technical documentation
 
 [Introduction](https://github.com/yasdwarka/To-do-App/wiki)
 
-[Functioning of the to do App](https://github.com/yasdwarka/To-do-App/wiki/2.-Functioning-of-the-to-do-App)
+[To-do- App](https://github.com/yasdwarka/To-do-App/wiki/2.-To-do-App)
 
 [Finding bugs](https://github.com/yasdwarka/To-do-App/wiki/3.-Finding-bugs)
 
