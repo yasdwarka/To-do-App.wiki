@@ -12,8 +12,6 @@ Welcome to the To-do-App  Technical documentation
 
 1. [Adding Tests](https://github.com/yasdwarka/To-do-App/wiki/4.-Adding-Tests)
 
-1. [To do App performance Audit](https://github.com/yasdwarka/To-do-App/wiki/5.-To-do-App-performance-Audit)
-
 1. [Competitor's App performance Audit](https://github.com/yasdwarka/To-do-App/wiki/6.-Competitor's-App-performance-Audit)
 
 1. [Summary](https://github.com/yasdwarka/To-do-App/wiki/7.-Summary)
