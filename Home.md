@@ -14,7 +14,7 @@ Welcome to the To-do-App  Technical documentation
 
 1. [Competitor's App performance Audit](https://github.com/yasdwarka/To-do-App/wiki/6.-Competitor's-App-performance-Audit)
 
-1. [Summary](https://github.com/yasdwarka/To-do-App/wiki/7.-Summary)
+1. [Summary](https://github.com/yasdwarka/To-do-App/wiki/6.-Summary/_edit)
 
 1. [Conclusions](https://github.com/yasdwarka/To-do-App/wiki/8.-Conclusions)
 
